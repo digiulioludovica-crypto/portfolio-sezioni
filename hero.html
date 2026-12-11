@@ -40,7 +40,7 @@ h1{font-size:clamp(34px,5.4vw,68px);line-height:1.05;font-weight:800;letter-spac
 .cursor{position:absolute;z-index:3;left:70%;top:85%;animation:mv 2.2s cubic-bezier(.6,.05,.25,1) .2s forwards;pointer-events:none}
 .cursor span{display:inline-block;margin:2px 0 0 14px;background:#FF7A59;color:#fff;font:600 14px Inter,sans-serif;padding:4px 10px;border-radius:999px 999px 999px 4px}
 @keyframes mv{to{left:46%;top:56%}}
-.sub{margin-top:54px;font-size:clamp(16px,1.5vw,19px);line-height:1.55;color:#4A475E;max-width:46ch}
+.sub{margin-top:56px;font-size:clamp(18px,1.9vw,24px);line-height:1.5;color:#4A475E;max-width:44ch}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .chip{font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.8);border:1px solid rgba(28,26,46,.08);opacity:0;transform:translateY(8px);animation:up .5s forwards}
 .chip:nth-child(1){animation-delay:2.2s}.chip:nth-child(2){animation-delay:2.35s}.chip:nth-child(3){animation-delay:2.5s}
@@ -58,5 +58,5 @@ h1{font-size:clamp(34px,5.4vw,68px);line-height:1.05;font-weight:800;letter-spac
 <div class="eyebrow"><span class="dot"></span>Digital Product Designer</div>
 <h1>Progetto prodotti digitali che <span class="sel serif">funzionano davvero<i class="h a"></i><i class="h b"></i><i class="h c"></i><i class="h d"></i><span class="tag">Utente × Business × Tecnologia</span></span></h1>
 <p class="sub">Parto dal problema, leggo i dati e le persone, e accompagno il progetto dall'analisi al kick-off di produzione.</p>
-<div class="chips"><span class="chip">🎯 Product Owner in Tantosvago</span><span class="chip">🧭 3 portali verticali</span><span class="chip">🎓 Master in Product Management</span></div>
+
 <div class="stickies"><div class="sticky"><b>Utente</b>Cosa deve fare e dove si blocca.</div><div class="sticky"><b>Business</b>Quali obiettivi deve raggiungere.</div><div class="sticky"><b>Tecnologia</b>Cosa è realizzabile e con quali vincoli.</div></div></div><script>(function(){var w=document.querySelector(".wrap");function fit(){var W=innerWidth,H=innerHeight;if(!W||!H)return;var best=null;for(var s=1;s>=0.3;s-=0.02){w.style.width=(W/s)+"px";w.style.transform="none";var h=w.scrollHeight;if(h*s<=H){best=s;break}}if(best===null){best=0.3;w.style.width=(W/best)+"px"}var h2=w.scrollHeight*best;w.style.transform="translateY("+Math.max(0,(H-h2)/2)+"px) scale("+best+")";}window.addEventListener("resize",fit);window.addEventListener("load",fit);if(document.fonts)document.fonts.ready.then(fit);fit();setTimeout(fit,500);setTimeout(fit,1500)})()</script></body></html>
